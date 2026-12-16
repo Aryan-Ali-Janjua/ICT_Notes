@@ -1,7 +1,10 @@
 ICT Class Notes
 
 1. Cloud Computing: It means using storage and software over the internet instead of relying only on your own device.
+Example: Saving photos to Google Drive and opening them on another phone.
 
 2. Computer Network: It is a group of connected devices that can share data and resources with each other.
+Example: Several phones and laptops at home sharing one Wi-Fi connection.
 
 3. Cybersecurity: It is the practice of protecting devices, accounts and data from attacks and unauthorised access.
+Example: Using a strong password and a verification code to protect an email account.
