@@ -1,0 +1,7 @@
+ICT Class Notes
+
+1. Cloud Computing: It means using storage and software over the internet instead of relying only on your own device.
+
+2. Computer Network: It is a group of connected devices that can share data and resources with each other.
+
+3. Cybersecurity: It is the practice of protecting devices, accounts and data from attacks and unauthorised access.
